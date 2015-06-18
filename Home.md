@@ -25,7 +25,7 @@ This project deals with the following data to establish conclusion on this probl
 
 **PROCEDURE TAKEN TO ESTABLISH CONCLUSION**  
 A python program was created to manipulate all the data needed for this problem and display the results. This program was also tested. The python program, all the needed datasets and the tester program were uploaded to the github repository [hw2_chicago_data_challenge](https://github.com/hmbugi/hw2_chicago_data_challenge) which has 5 files(excluding the README.md) used to come up wit the result of the relationships.  
-Two files are explain in details below. the remaining three files are holding the datasets in csv format  
+Two files are explained in details below. the remaining three files are holding the datasets in csv format  
 
 **data_challenge.py**   
 This is the python program written to manipualate the datasets and come up with the relatiohship among them.   
@@ -35,7 +35,7 @@ This is the python program written to manipualate the datasets and come up with 
 4. the correlation is found withing function correlation which returns the correlation coeefficient  
 
 **test.py**   
-This is a tester program which does unit testing for the python program data_challenge.py . It tests all the methods. It has five functions to accomplish its work.   
+This is a tester program which does unit testing for the python program data_challenge.py. It tests all the methods. It has five functions to accomplish its work.   
 1. test_fileexists - tests function fileexist     
 2. test_isreadable - tests function isreadable    
 3. test_parserreturn - tests functions socioparser, birthparser and deathparser     
